@@ -1,0 +1,19 @@
+title: '[Idea] '
+body:
+- type: markdown
+  attributes:
+    value: '**Publicznie / Public.** Pomiń dane osobowe, zdrowotne, poufne i hasła. / Leave out personal, health and confidential data, including passwords.'
+- type: textarea
+  id: idea
+  attributes:
+    label: Jaki pomysł chcesz omówić? / What idea would you like to discuss?
+    description: Opisz potrzebę. / Describe the need.
+  validations:
+    required: true
+- type: textarea
+  id: help
+  attributes:
+    label: W czym inni mogą pomóc? / How can others help?
+    description: Pytania i próby są mile widziane. / Questions and tests are welcome.
+  validations:
+    required: false

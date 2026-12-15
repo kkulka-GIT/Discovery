@@ -1,0 +1,28 @@
+name: Błąd lub dostępność / Bug or accessibility
+description: Zgłoś błąd lub niedostępny element. Report a bug or access issue.
+title: '[Barrier] '
+body:
+- type: markdown
+  attributes:
+    value: '**Publicznie / Public.** Pomiń dane osobowe, zdrowotne, poufne i hasła. / Leave out personal, health and confidential data, including passwords.'
+- type: textarea
+  id: barrier
+  attributes:
+    label: Co się nie udało? / What went wrong?
+    description: Podaj miejsce i skutek. / Where did it happen and what was the impact?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Jak to powtórzyć? / How can we reproduce this?
+    description: Jeśli chcesz, podaj kroki i narzędzie. / Steps and tools are optional.
+  validations:
+    required: false
+- type: textarea
+  id: expected
+  attributes:
+    label: Oczekiwany efekt / Expected result
+    description: Co powinno się stać? / What should happen?
+  validations:
+    required: false

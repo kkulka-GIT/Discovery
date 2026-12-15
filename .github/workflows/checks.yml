@@ -1,0 +1,31 @@
+name: Discovery checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate documentation, links and discoveries
+        run: |
+          python3 tools/check.py
+          python3 -m unittest discover -s tests -v
+      - name: Validate forms and workflow YAML
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          node tests/forms.mjs
+      - name: Build static site
+        run: python3 tools/build.py
+      - name: Test accessibility, keyboard use and reflow
+        env:
+          SITE_DIR: _site
+        run: npm test

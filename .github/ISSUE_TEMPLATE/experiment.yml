@@ -1,0 +1,28 @@
+name: Eksperyment / Experiment
+description: Zaproponuj próbę lub opisz wynik. Propose a test or report results.
+title: '[Experiment] '
+body:
+- type: markdown
+  attributes:
+    value: '**Publicznie / Public.** Pomiń dane osobowe, zdrowotne, poufne i hasła. / Leave out personal, health and confidential data, including passwords.'
+- type: textarea
+  id: question
+  attributes:
+    label: Co sprawdzasz? / What are you testing?
+    description: Jeśli znasz, podaj numer odkrycia. / Add the discovery ID if known.
+  validations:
+    required: true
+- type: textarea
+  id: method
+  attributes:
+    label: Sposób i kryterium / Method and criterion
+    description: Kiedy uznasz, że pomysł nie działa? / What would show the idea failed?
+  validations:
+    required: false
+- type: textarea
+  id: outcome
+  attributes:
+    label: Wyniki i ograniczenia / Results and limits
+    description: Jeśli to plan, napisz „plan”. / If untested, write “planned”.
+  validations:
+    required: false

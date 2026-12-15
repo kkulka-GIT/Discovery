@@ -1,0 +1,28 @@
+Discovery — proposed licensing terms / proponowane licencje
+==========================================================
+
+The owner must confirm these terms before first public distribution.
+This draft records a proposal. It does not itself grant rights in third-party material.
+
+Po zatwierdzeniu przez właściciela / Upon approval by the owner
+
+- Original documentation, discovery records, translations, narrative content of
+  the website and original illustrations (including the mark, seeds and taxi
+  SVG files) are licensed under Creative Commons Attribution 4.0 International.
+  Full terms in LICENSES/CC-BY-4.0.txt.
+- Source code, HTML markup, stylesheets, scripts, tests, configuration and
+  automation are licensed under the MIT License in LICENSES/MIT.txt.
+- The DM Sans and Fraunces fonts are distributed under their own SIL Open
+  Font Licenses in docs/assets/OFL-DMSans.txt and docs/assets/OFL-Fraunces.txt.
+  The GitHub mark identifies the linked service and belongs to its owner.
+  No claim of ownership of third-party names or marks is made.
+
+Dokumentacja, opisy odkryć, tłumaczenia, treści strony i autorskie ilustracje
+podlegają CC BY 4.0. Kod, znaczniki HTML, arkusze stylów, skrypty, testy,
+konfiguracja i automatyzacja podlegają MIT. Fonty i cudze znaki zachowują
+odrębne warunki wskazane powyżej.
+
+Suggested content credit / Przykład podpisu
+“Discovery contributors, Discovery — Open Ideas, Universal Access”,
+with a link to the original, https://creativecommons.org/licenses/by/4.0/
+and a note describing changes. Retain any supplied author credits.

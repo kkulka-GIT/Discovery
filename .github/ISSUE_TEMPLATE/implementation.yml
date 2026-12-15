@@ -1,0 +1,28 @@
+name: Rozwinięcie / Implementation
+description: Rozwiń odkrycie lub zaproponuj własny wariant. Extend a discovery.
+title: '[Implementation] '
+body:
+- type: markdown
+  attributes:
+    value: '**Publicznie / Public.** Pomiń dane osobowe, zdrowotne, poufne i hasła. / Leave out personal, health and confidential data, including passwords.'
+- type: textarea
+  id: change
+  attributes:
+    label: Które odkrycie i jaka zmiana? / Which discovery and what change?
+    description: Wystarczy tytuł i krótki opis. / A name and short description will do.
+  validations:
+    required: true
+- type: textarea
+  id: state
+  attributes:
+    label: Co już działa? / What works today?
+    description: Rozdziel plany i wyniki. / Separate plans from results.
+  validations:
+    required: false
+- type: textarea
+  id: limits
+  attributes:
+    label: Warunki, ryzyka i test / Requirements, risks and test
+    description: Opisz zgody i drogę bez automatyzacji. / Consider consent and a manual fallback.
+  validations:
+    required: false

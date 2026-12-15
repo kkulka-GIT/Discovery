@@ -1,0 +1,12 @@
+title: '[Discovery] '
+body:
+- type: markdown
+  attributes:
+    value: '**Publicznie / Public.** Pomiń dane osobowe, zdrowotne, poufne i hasła. / Leave out personal, health and confidential data, including passwords.'
+- type: textarea
+  id: question
+  attributes:
+    label: O czym porozmawiamy? / What shall we discuss?
+    description: Napisz własnymi słowami. / Use your own words.
+  validations:
+    required: true

@@ -1,0 +1,21 @@
+name: Pomysł / Idea
+description: Zaproponuj zmianę. Suggest a change.
+title: '[Idea] '
+body:
+- type: markdown
+  attributes:
+    value: '**Publicznie / Public.** Pomiń dane osobowe, zdrowotne, poufne i hasła. / Leave out personal, health and confidential data, including passwords.'
+- type: textarea
+  id: idea
+  attributes:
+    label: Co warto zmienić? / What could change?
+    description: Może to być jedno zdanie lub pytanie. / A sentence or question is enough.
+  validations:
+    required: true
+- type: textarea
+  id: benefit
+  attributes:
+    label: Komu i jak to pomoże? / Who could benefit and how?
+    description: Nie podawaj nazwisk. / Leave out names.
+  validations:
+    required: false
