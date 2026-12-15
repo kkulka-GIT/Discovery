@@ -12,7 +12,7 @@ Discovery to otwarta inicjatywa ludzi, którzy chcą ułatwić innym korzystanie
 - **Masz pomysł?** [Zaproponuj zmianę](https://github.com/kkulka-GIT/Discovery/issues/new?template=idea.yml) lub [porozmawiaj z innymi](https://github.com/kkulka-GIT/Discovery/discussions).
 - **Chcesz coś sprawdzić?** [Wypróbuj trzy krótkie scenariusze](experiments/0001-service-handoff/README.md). Podziel się też wynikiem, który przeczy naszym założeniom.
 
-Linki społecznościowe wymagają uruchomienia repozytorium i odpowiednich funkcji GitHuba. Bez konta możesz zacząć od [karty pomysłu](research/idea-card.md) i przekazać ją wybranej osobie. Ustal z nią, co można zacytować.
+Do pisania na GitHubie potrzebujesz konta. Bez niego możesz zacząć od [karty pomysłu](research/idea-card.md) i przekazać ją wybranej osobie. Ustal z nią, co można zacytować.
 
 ## Pierwsze odkrycie
 
@@ -38,4 +38,4 @@ Etap dotyczy konkretnego twierdzenia lub elementu. Można wrócić do wcześniej
 
 ## Licencje
 
-[Proponowany podział](LICENSE) obejmuje treści i autorskie ilustracje na CC BY 4.0, kod na MIT oraz czcionki na ich własnych licencjach. Przed pierwszym publicznym udostępnieniem właściciel potwierdza wybór licencji.
+Teksty, tłumaczenia i autorskie ilustracje udostępniamy na [CC BY 4.0](LICENSES/CC-BY-4.0.txt), a kod na [MIT](LICENSES/MIT.txt). Czcionki DM Sans i Fraunces mają osobne licencje. [Zobacz zakres licencji i przykład podpisu](LICENSE).

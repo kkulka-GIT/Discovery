@@ -6,7 +6,7 @@ Anyone can discover something. Everyone can plant a seed. AI should help those s
 
 ## Start with one sentence
 
-“I want to book an appointment, but my screen reader skips the available times.” That is enough. Leave out personal details. Once the GitHub community is open, [report a problem](https://github.com/kkulka-GIT/Discovery/issues/new?template=problem.yml), [suggest an idea](https://github.com/kkulka-GIT/Discovery/issues/new?template=idea.yml) or [discuss it](https://github.com/kkulka-GIT/Discovery/discussions). Without an account, use the [offline idea card](research/idea-card.md) and ask someone you trust to post only the wording you approve.
+“I want to book an appointment, but my screen reader skips the available times.” That is enough. Leave out personal details. [Report a problem](https://github.com/kkulka-GIT/Discovery/issues/new?template=problem.yml), [suggest an idea](https://github.com/kkulka-GIT/Discovery/issues/new?template=idea.yml) or [discuss it](https://github.com/kkulka-GIT/Discovery/discussions). Without an account, use the [offline idea card](research/idea-card.md) and ask someone you trust to post only the wording you approve.
 
 ## First discovery
 
@@ -20,4 +20,8 @@ An **idea** proposes a change. A **hypothesis** predicts an outcome we can chall
 
 Browse [discoveries](discoveries/README.md), [research](research/README.md), [experiments](experiments/README.md) and [prototypes](prototypes/README.md). The [roadmap](ROADMAP.md) sets the next questions. [Run the site locally](docs/README.md) by opening the English HTML file from a downloaded copy. WCAG 2.2 AA is a goal. [Read the test limits](docs/ACCESSIBILITY.md).
 
-Follow the [community rules](CODE_OF_CONDUCT.md) and [privacy guidance](SECURITY.md). The [proposed licenses](LICENSE) are CC BY 4.0 for original content and artwork and MIT for code, with separate font licenses. Approval is required before first public release.
+Follow the [community rules](CODE_OF_CONDUCT.md) and [privacy guidance](SECURITY.md).
+
+## Licenses
+
+Original text, translations and illustrations are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Code is licensed under [MIT](LICENSES/MIT.txt). DM Sans and Fraunces have separate font licenses. [See the scope and suggested credit](LICENSE).
